@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # VibeFlow — AI-Powered Visualization & Reasoning
 
 VibeFlow is a dark, futuristic workspace that helps engineers visualise, understand, and debate complex codebases. Upload a source folder to generate structural graphs, interactive charts, and conversational insights powered by DeepSeek (bring your own API key).
