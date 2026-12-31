@@ -60,7 +60,3 @@ Without a key, the AI Reasoning tab gracefully falls back to local summaries.
 =======
 # VibeFlow
 A modern, dark-themed web platform that transforms how developers understand and interact with codebases through visual graphs, AI-powered reasoning, and intelligent code evaluation.
->>>>>>> 055ca748b8bfaa602b00c809fbec4dff77114eda
-=======
-# Vibeflow
->>>>>>> e38eb3a2e6aff6dbfa1184aadbb753a019b3d776
